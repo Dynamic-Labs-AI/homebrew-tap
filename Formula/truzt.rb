@@ -4,31 +4,31 @@
 class Truzt < Formula
   desc "Truzt — secure mesh network client."
   homepage "https://truzt.lk/"
-  version "2.9.6"
+  version "2.10.0"
   license "BSD-3-Clause"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://pkgs.truzt.lk/release/v2.9.6/truzt_2.9.6_darwin_amd64.tar.gz"
-      sha256 "acf49983dbf335f2d8a1a9df3d061fdb772c61c10c68d557e19080b65c7eba1c"
+      url "https://pkgs.truzt.lk/release/v2.10.0/truzt_2.10.0_darwin_amd64.tar.gz"
+      sha256 "088ef51a4504e98a29ebdf07349ca27da3a3a6c61e3a26d85f02c3bcfa52666e"
       define_method(:install) { bin.install "truzt" }
     end
     if Hardware::CPU.arm?
-      url "https://pkgs.truzt.lk/release/v2.9.6/truzt_2.9.6_darwin_arm64.tar.gz"
-      sha256 "543598648c64da270f9cc1673007cd59dc6e798c101dbd518705137afd3d5bac"
+      url "https://pkgs.truzt.lk/release/v2.10.0/truzt_2.10.0_darwin_arm64.tar.gz"
+      sha256 "4726128473dea4e2b40c88a569b70e94f1b651c50ef26da92d88fa32bcfedd60"
       define_method(:install) { bin.install "truzt" }
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://pkgs.truzt.lk/release/v2.9.6/truzt_2.9.6_linux_amd64.tar.gz"
-      sha256 "ce64030017f51d96ead276f5d058b9a5d944f44035e9cac4fb06fdeea2a9748c"
+      url "https://pkgs.truzt.lk/release/v2.10.0/truzt_2.10.0_linux_amd64.tar.gz"
+      sha256 "2003da0aafa94cfe9086b139f5d785fc322a876afae2e108f6c9495858990f2b"
       define_method(:install) { bin.install "truzt" }
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://pkgs.truzt.lk/release/v2.9.6/truzt_2.9.6_linux_arm64.tar.gz"
-      sha256 "36e871491f7bad47a4bd015c841da7c2f5d6975a293d2d5bf72bcd3adfdfea5a"
+      url "https://pkgs.truzt.lk/release/v2.10.0/truzt_2.10.0_linux_arm64.tar.gz"
+      sha256 "8e90d8a556c8fba5f0687c9b52bcc3b66597a2f4b84d7007298dd857402ececc"
       define_method(:install) { bin.install "truzt" }
     end
   end
