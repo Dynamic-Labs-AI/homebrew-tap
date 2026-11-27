@@ -9,6 +9,7 @@ brew tap dynamic-labs-ai/tap
 | **klctl** | `brew install klctl` | KubeLord control CLI: app settings, zero-downtime rollouts and cost. [Guide](https://github.com/Dynamic-Labs-AI/klctl#readme) |
 | **truzt** | `brew install truzt` | Truzt secure mesh network client |
 | **truzt** (desktop) | `brew install --cask truzt` | Truzt Desktop client |
+| **posone** (desktop) | `brew install --cask posone` | PosOne till, the point of sale for parts shops, parts warehouses and garages |
 
 Upgrade everything from this tap with `brew upgrade`, or one package with `brew upgrade <name>`.
 
@@ -21,6 +22,7 @@ the next release overwrites them.
 |---|---|
 | `Formula/klctl.rb` | `Dynamic-Labs-AI/klctl` → `.github/workflows/release.yml` (`scripts/homebrew-formula.sh`) |
 | `Formula/truzt.rb`, `Casks/truzt.rb` | the Truzt release pipeline |
+| `Casks/posone.rb` | `Dynamic-Labs-AI/PosOne-Desktop-Client` → `.github/workflows/release.yml` (`scripts/publish.mjs`) |
 
 klctl's archives are downloaded from `https://pkgs.dynamic-labs.ai/Dynamic-Labs-AI/klctl/releases/…`,
 and each one is verified against the SHA-256 recorded in the formula.
