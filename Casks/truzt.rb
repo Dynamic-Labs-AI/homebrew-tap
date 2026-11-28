@@ -3,9 +3,9 @@
 cask "truzt" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.10.0"
-  sha256 arm:   "64fef2d87bdc16a433c73ff02b49e83cf487fdc39d0112b3c8090d17491be2b8",
-         intel: "56947ceb9e21895d870c829d5ee4467e29bec2f68e04bf24e65db573b796ecb0"
+  version "2.11.0"
+  sha256 arm:   "3d6b7430e26e317dae8f5b0e329ddae5d504ab645d9df1940bd923b73bf82f50",
+         intel: "5455f3436829379a1b594d747e83bc6fff863694b1a3e09fbf16a06ac6d7b2fe"
 
   url "https://pkgs.truzt.lk/release/v#{version}/Truzt-#{arch}-#{version}.pkg"
   name "Truzt"
