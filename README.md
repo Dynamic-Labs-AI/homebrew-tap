@@ -9,7 +9,7 @@ brew tap dynamic-labs-ai/tap
 | **klctl** | `brew install klctl` | KubeLord control CLI: app settings, zero-downtime rollouts and cost. [Guide](https://github.com/Dynamic-Labs-AI/klctl#readme) |
 | **truzt** | `brew install truzt` | Truzt secure mesh network client |
 | **truzt** (desktop) | `brew install --cask truzt` | Truzt Desktop client |
-| **posone** (desktop) | `brew install --cask posone` | PosOne till, the point of sale for parts shops, parts warehouses and garages |
+| **posone** (desktop, Linux) | `brew install --cask posone` | PosOne till, the point of sale for parts shops, parts warehouses and garages; on Linux (x86_64) only |
 
 Upgrade everything from this tap with `brew upgrade`, or one package with `brew upgrade <name>`.
 
