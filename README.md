@@ -9,6 +9,8 @@ brew tap dynamic-labs-ai/tap
 | **klctl** | `brew install klctl` | KubeLord control CLI: app settings, zero-downtime rollouts and cost. [Guide](https://github.com/Dynamic-Labs-AI/klctl#readme) |
 | **truzt** | `brew install truzt` | Truzt secure mesh network client |
 | **truzt** (desktop) | `brew install --cask truzt` | Truzt Desktop client |
+| **waytalk** (desktop) | `brew install --cask waytalk` | WayTalk: team chat, calls and huddles (macOS). Updates itself |
+| **waytalk-server** | `brew install waytalk-server` | WayTalk server for self-hosting (`waytalk`, `waytalk-provision`) |
 | **posone** (desktop, Linux) | `brew install --cask posone` | PosOne till, the point of sale for parts shops, parts warehouses and garages; on Linux (x86_64) only |
 
 Upgrade everything from this tap with `brew upgrade`, or one package with `brew upgrade <name>`.
@@ -22,6 +24,7 @@ the next release overwrites them.
 |---|---|
 | `Formula/klctl.rb` | `Dynamic-Labs-AI/klctl` → `.github/workflows/release.yml` (`scripts/homebrew-formula.sh`) |
 | `Formula/truzt.rb`, `Casks/truzt.rb` | the Truzt release pipeline |
+| `Casks/waytalk.rb`, `Formula/waytalk-server.rb` | the shared pkgs.dynlab.dev publisher (`Dynamic-Labs-AI/DevOps` → `deployments/pkgs`), on each WayTalk desktop / server release |
 | `Casks/posone.rb` | `Dynamic-Labs-AI/PosOne-Desktop-Client` → `.github/workflows/release.yml` (`scripts/publish.mjs`) |
 
 klctl's archives are downloaded from `https://pkgs.dynamic-labs.ai/Dynamic-Labs-AI/klctl/releases/…`,
