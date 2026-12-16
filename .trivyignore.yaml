@@ -1,0 +1,23 @@
+# Accepted Trivy findings (ISO-36 / ISO-71). Read by .github/workflows/security-scan.yml.
+#
+# Every entry needs all four: the finding id, a statement with the REASON and the
+# APPROVER, and an expiry date. On `expired_at` the entry stops applying and the
+# finding fails the scan again, so an exception is reviewed instead of forgotten.
+# Maximum 90 days; prefer fixing over accepting.
+#
+# vulnerabilities:
+#   - id: CVE-2026-12345
+#     paths: ["package-lock.json"]       # optional: only here
+#     statement: "Not reachable: we never call X. Approved by <name>, <date>."
+#     expired_at: 2027-03-31
+# secrets:
+#   - id: <rule id>
+#     paths: ["path/to/testdata"]
+#     statement: "Test fixture, not a real key. Approved by <name>, <date>."
+#     expired_at: 2027-03-31
+# misconfigurations:
+#   - id: DS-0002
+#     statement: "..."
+#     expired_at: 2027-03-31
+
+vulnerabilities: []

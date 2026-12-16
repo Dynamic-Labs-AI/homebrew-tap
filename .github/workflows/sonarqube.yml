@@ -1,0 +1,49 @@
+# SonarQube code analysis of main → https://sonarqube.dynlab.dev (UI: VPN, Truzt SSO).
+#
+# Standard Dynamic Labs workflow: the same file in every app repo; settings in
+# sonar-project.properties. The report goes to https://sonarqube-ci.dynlab.dev, the
+# public name that carries only the scanner's API paths (GitOps stage,
+# platform/guardrails/sonarqube.yaml).
+#
+# Community Build keeps ONE branch per project, so only main is analysed (analysing
+# another branch would overwrite main's results).
+#
+# Secret: SONAR_TOKEN, a project analysis token that can only upload to this project.
+# Until the project and its token exist, the run skips the analysis with a notice.
+name: SonarQube
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sonarqube-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  scan:
+    name: Analyze
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+    steps:
+      - name: No project token yet
+        if: env.SONAR_TOKEN == ''
+        run: echo "::notice::SONAR_TOKEN is not set for this repository yet; analysis skipped (DevOps creates the project and its token)."
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: env.SONAR_TOKEN != ''
+        with:
+          fetch-depth: 0              # full history: blame and new-code detection
+          persist-credentials: false
+
+      - name: SonarQube scan
+        if: env.SONAR_TOKEN != ''
+        uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8.5.1
+        env:
+          SONAR_HOST_URL: https://sonarqube-ci.dynlab.dev
