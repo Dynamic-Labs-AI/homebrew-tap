@@ -1,8 +1,8 @@
 # PosOne, the till of the PosOne point of sale (desktop app with the sidecar inside), for Linux.
 # Written by the PosOne-Desktop-Client release (docs/release.md 4). Do not edit by hand.
 cask "posone" do
-  version "1.0.1"
-  sha256 x86_64_linux: "02487b13ddea3f930749aa35a1c759218aac649fc6fb3186c740da0de1587dca"
+  version "1.1.0-rc.6"
+  sha256 x86_64_linux: "fe428eb2b648da5efdd68a9138180f83fd27a3b55fc69401018ec237c40f90a2"
 
   on_linux do
     url "https://pkgs.dynlab.dev/posone/release/desktop/v#{version}/PosOne_#{version}_amd64.AppImage"
