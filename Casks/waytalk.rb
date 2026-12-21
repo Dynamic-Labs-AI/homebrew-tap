@@ -4,9 +4,9 @@
 cask "waytalk" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.4.12"
-  sha256 arm:   "ed726fb100c602770914514709ca73163bf3ff06e42a85c92978b6474f0bb30d",
-         intel: "8de633ee517fa4acc9a7928afd6cbd84abad4056c87172409af9dc47aff514b5"
+  version "0.4.13"
+  sha256 arm:   "88020c709912ca2895e2e85336709adb85655e0c8101e3d872491b5ab8400a42",
+         intel: "054001fddc8d4a9174069efc604c50e75277f7da167a3e9ca5324f2c8a75ca46"
 
   url "https://pkgs.dynlab.dev/waytalk/release/v#{version}/WayTalk-#{version}-mac-#{arch}.dmg"
   name "WayTalk"
