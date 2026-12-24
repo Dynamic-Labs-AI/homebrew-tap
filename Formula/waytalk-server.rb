@@ -5,7 +5,7 @@
 class WaytalkServer < Formula
   desc "WayTalk team chat server (all services in one process)"
   homepage "https://github.com/Dynamic-Labs-AI/WayTalk-Engine"
-  version "0.4.0"
+  version "0.5.0"
   livecheck do
     url "https://pkgs.dynlab.dev/waytalk/server/release/latest/version"
     regex(/(\d+(?:\.\d+)+)/i)
@@ -13,23 +13,23 @@ class WaytalkServer < Formula
 
   on_macos do
     on_arm do
-      url "https://pkgs.dynlab.dev/waytalk/server/release/v0.4.0/waytalk_0.4.0_darwin_arm64.tar.gz"
-      sha256 "4b361291b094870d953513c3543a7df16fd71e098cedf4e64c29da7f925fe6c4"
+      url "https://pkgs.dynlab.dev/waytalk/server/release/v0.5.0/waytalk_0.5.0_darwin_arm64.tar.gz"
+      sha256 "9f4ed2acda101a0a3feaf46c82e303584441fd0d78225f1c49a83a4d5a3224ff"
     end
     on_intel do
-      url "https://pkgs.dynlab.dev/waytalk/server/release/v0.4.0/waytalk_0.4.0_darwin_amd64.tar.gz"
-      sha256 "3f97c6cdfd26c93d79004209e33c04f16d7e5dc59870926beabff80cad1df97d"
+      url "https://pkgs.dynlab.dev/waytalk/server/release/v0.5.0/waytalk_0.5.0_darwin_amd64.tar.gz"
+      sha256 "a5f6932214681e3192908a342106b549cc02a739b002eba9578cacea639adfbc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://pkgs.dynlab.dev/waytalk/server/release/v0.4.0/waytalk_0.4.0_linux_arm64.tar.gz"
-      sha256 "d23f2973be423e881abd010395b91577dc07217abbb882d08f4818243cf42dc5"
+      url "https://pkgs.dynlab.dev/waytalk/server/release/v0.5.0/waytalk_0.5.0_linux_arm64.tar.gz"
+      sha256 "2c9c54fffab31ed7aa77686b69bdbba7e20be0a9e55fdf67aa0daffa3f664fe2"
     end
     on_intel do
-      url "https://pkgs.dynlab.dev/waytalk/server/release/v0.4.0/waytalk_0.4.0_linux_amd64.tar.gz"
-      sha256 "729d9f2757396276559848b399ecf4332f3c5e6c61bdace385d1149742b1255e"
+      url "https://pkgs.dynlab.dev/waytalk/server/release/v0.5.0/waytalk_0.5.0_linux_amd64.tar.gz"
+      sha256 "12cdeae69b011a12d7b8fe46040502635ab8e159925898f268d586347bf13cbc"
     end
   end
 
